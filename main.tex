@@ -1,0 +1,259 @@
+% -- Encoding UTF-8 without BOM
+% -- XeLaTeX => PDF (BIBER)
+%
+% NOTAS DE OPTIMIZACIÓN PARA OVERLEAF:
+%   1. Redimensiona photo.jpeg a ~600px de ancho ANTES de subirla a Overleaf.
+%      (Una foto de varios MB es la principal causa de compilación lenta.)
+%   2. Mientras editas, puedes activar modo borrador para acelerar:
+%        \documentclass[espanol,draft]{cv-style}
+%      Quita 'draft' para la versión final.
+%   3. En Overleaf > Menu (izq. arriba) puedes desactivar "Auto Compile"
+%      para que solo compile cuando le des Recompile manualmente.
+%   4. En Menu > Compiler asegúrate de que esté en XeLaTeX.
+
+\documentclass[espanol]{cv-style}     % Añade 'print' para quitar colores; 'espanol' cambia formato de fecha.
+%\setdefaultlanguage{spanish}
+%\sethyphenation[variant=spanish]{}{}
+
+\usepackage{graphicx}
+
+% -- Macro para fechas (evita repetir \scalebox{.8}[1.0]{...} en cada entry)
+\newcommand{\fecha}[1]{\scalebox{.8}[1.0]{#1}}
+
+\begin{document}
+
+\header{Eliaquin}{Clavijo Manuttupa}
+\lastupdated
+
+%----------------------------------------------------------------------------------------
+% SIDEBAR
+%----------------------------------------------------------------------------------------
+\begin{aside}
+\includegraphics[width=4cm]{photo1.jpeg}
+%
+\section{datos personales}
+29 años
+DNI: 75015118
+%
+\section{contacto}
+(+51) 950329244
+~
+\href{https://www.linkedin.com/in/eliaquin-clavijo-manuttupa-3a962612b/}{linkedin: eliaquin-clavijo-manuttupa-3a962612b}
+~
+eliaquinltm@gmail.com
+~
+As. Luzmila del Solar B-6
+San Sebastián, Cusco, Perú
+%
+\section{idiomas}
+Español (lengua materna),
+Inglés (B2 Upper Intermediate),
+Portugués (Básico)
+%
+\section{lenguajes de programación}
+{Python \color{red} $\varheartsuit$}, C, C\#, C++, Java, Javascript, Dart, PHP, TypeScript, HTML5
+%
+\section{herramientas de desarrollo y frameworks}
+Spring Framework,
+Angular,
+TypeScript,
+React Native,
+Serverless Framework,
+AWS
+%
+\section{otras tecnologías}
+Línea de comandos Linux, RabbitMQ, Swagger, Zipkin, GIT, MySQL/PostgreSQL, Redis/MongoDB, \LaTeX, AWS (EC2, S3, DynamoDB, SQS, Chime), Azure DevOps, Docker, metodologías ágiles, Firebase.
+%
+\end{aside}
+
+%----------------------------------------------------------------------------------------
+% RESUMEN
+%----------------------------------------------------------------------------------------
+\vspace{0.2cm}
+\section{Resumen}
+\vspace{-0.2cm}
+Soy desarrollador cloud con más de 7 años en el sector, capaz de aprender de forma constante y responsable; también soy proactivo, con capacidad de adaptación a los cambios, trabajo en equipo y siempre busco obtener el mejor resultado posible.
+
+Bachiller formado en Ciencias de la Computación de la Universidad Nacional San Antonio Abad del Cusco.
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCIA
+%----------------------------------------------------------------------------------------
+\section{experiencia}
+\vspace{-0.2cm}
+\begin{entrylist}
+
+\entry
+  {\fecha{Oct, 2024 -- Act, 2026}}
+  {Oficina Nacional de Procesos Electorales}
+  {Lima, Perú}
+  {\jobtitle{Software Engineering Team Lead}\\
+Proyectos: SIGEA, participé en el mantenimiento del proyecto, así como agregar nuevas funcionalidades.
+
+SISPLAN: participé en el proceso de análisis, arquitectura, devops y desarrollo de la nueva versión del sistema para las elecciones generales del 2026, liderando el equipo técnico.
+El desarrollo se realizó utilizando Java 21, Angular 19, Spring Boot, microservicios, bases de datos SQL, programación funcional, patrones de diseño y principios SOLID.
+
+REP: liderando la revisión técnica del sistema, evaluando mejoras a nivel de arquitectura e implementación. Trabajando en nuevas integraciones, incluyendo firma digital, para mejorar la seguridad y funcionalidad.\\
+
+Ref. Julia Bartolo, Tel. 979286674, Cargo: Analista Funcional\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ene, 2022 -- Ago, 2024}}
+  {PANDERO S.A. EAFC}
+  {Lima, Perú}
+  {\jobtitle{Analista de Desarrollo de Software}\\
+Proyectos: Productos Seminuevos, Recaudación - Integración con terceros.
+Interconexiones con Banca en línea BCP, BBVA, IBK, Scotiabank (2024).
+
+Participé en el análisis, diseño de arquitectura, desarrollo y monitoreo de uso de los nuevos proyectos —Llamada Semanal, Nuevo Producto, Seminuevos y Recaudación—, generando mejoras en los procesos a nivel de negocio, así como ser parte del nuevo producto de la empresa.
+
+Desarrollo utilizando Java, Angular 17, Java Rx, Webflux, microservicios, arquitectura hexagonal, DDD, framework Spring Boot, GCP.\\
+
+Ref. Cristopher Vila Cordero, Tel. 949469500, Cargo: Líder Técnico\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ene -- Dic, 2022}}
+  {Ministerio de Salud del Perú}
+  {Lima, Perú}
+  {\jobtitle{Sr. Backend Developer}\\
+Proyectos: Carnet de Vacunación COVID-19, SisCOVID-19, Portal Salud.
+
+Tareas: implementación de backend con Java, TypeScript, AWS Cloud, PostgreSQL, MongoDB, Serverless, framework ts-lambda-api, Inversify y otras tecnologías en la nube para las aplicaciones del Carnet de Vacunación, utilizado oficialmente por el gobierno del Perú; administración de DevOps con Jenkins e implementación con AWS.\\
+
+Ref. Miguel Pazo Sánchez, Tel. 986607692, Cargo: Cloud Solutions Architect\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ene -- Dic, 2021}}
+  {NTT DATA Perú}
+  {Lima, Perú}
+  {\jobtitle{Desarrollador Backend (Solutions Assistant)}\\
+Cliente: Credicorp / Banco de Crédito del Perú.
+Proyecto: BCP Nuevo Telecrédito.
+Squad: Recaudación SREC.
+
+\begin{itemize}
+    \item Desarrollo de microservicios en la nube.
+    \item Tecnologías: Java 11, RxJava, Spring Boot, Kubernetes, CosmosDB, Spring Data JPA, CI/CD con Fortify, SonarQube, Jenkins, Jira.
+    \item Experiencia con metodología ágil (SCRUM).
+\end{itemize}
+
+Ref. Jorge Giraldez Cárdenas, Tel. 935866153, Cargo: Arquitecto de Soluciones\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ago -- Nov, 2020}}
+  {Money Express Center SAC}
+  {Cusco, Perú}
+  {\jobtitle{Desarrollador Backend}\\
+Desarrollo de REST APIs con el framework Spring usando arquitectura de microservicios, integrando un cliente Eureka para el manejo de instancias, trazabilidad distribuida con Zipkin, autenticación multifactor, manejo de réplicas en la base de datos con PostgreSQL, sistema de caché con Redis, integración y despliegue continuo con Jenkins, tests unitarios con JUnit y Mockito, y uso de contenedores con Docker.\\
+
+Ref. Luis Ángel Aguilar Rojas, Tel. 921279081, Cargo: Mobile Developer\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Abr -- Jul, 2020}}
+  {Innovar Information Technology Partners SRL}
+  {Cusco, Perú}
+  {\jobtitle{Desarrollador Full Stack}\\
+Desarrollo de APIs con arquitectura de microservicios usando el framework ASP.NET Core, así como su integración con herramientas como Swagger y RabbitMQ, desarrollo de tests unitarios y uso de herramientas como SonarQube.
+
+Desarrollo de aplicaciones web con el framework Angular usando la librería Angular Material y NSwagStudio.\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ene -- Mar, 2020}}
+  {Java For Smart Information Technologies E.I.R.L.}
+  {Cusco, Perú}
+  {\jobtitle{Desarrollador Móvil}\\
+Diseño, implementación y despliegue de una aplicación multiplataforma desarrollada en React Native, implementando autenticación con redes sociales, notificaciones push, manejo de versiones y publicación en las tiendas (Google Play y App Store).
+
+Aplicación desarrollada para el ámbito legal, disponible en las tiendas como ``Paolo Aldea''.\\
+
+Ref. Carlos Alberto Borda, Tel. 984722333, Cargo: Líder de Proyecto\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ago -- Dic, 2019}}
+  {Casa del Sol S.C.R.L}
+  {Cusco, Perú}
+  {\jobtitle{Desarrollador Web}\\
+Diseño e implementación de un sistema web usando el framework Spring Boot, frontend desarrollado en Angular, uso de Git, Jira, Docker, Kubernetes y PostgreSQL entre otras herramientas. Proyecto desarrollado para la gestión de almacén, ventas, gestión de clases y tienda en línea, así como el sitio web de la empresa.\\
+
+Ref. Gladys Oblitas Zanabria, Tel. 984947892, Cargo: Directora Médica\\}
+
+\vspace{-0.3cm}
+\entry
+  {\fecha{Ene -- Dic, 2019}}
+  {Jehova Nissi Asesor y Consultor EIRL}
+  {Cusco, Perú}
+  {\jobtitle{Desarrollador Web}\\
+Desarrollo de reportes y una aplicación web de almacén utilizando el framework Laravel.
+Desarrollo de una aplicación web y móvil (híbrida) que conecta a clientes y profesionales utilizando Google Maps y ubicaciones en tiempo real, desarrollada en Laravel utilizando JavaScript, jQuery y Bootstrap; desarrollo móvil en React Native, trabajo realizado con metodologías ágiles (SCRUM).\\
+
+Ref. Idalida Zambrano Luza, Tel. 987594082, Cargo: Gerenta}
+
+\end{entrylist}
+
+%----------------------------------------------------------------------------------------
+% EDUCACIÓN
+%----------------------------------------------------------------------------------------
+\section{educación}
+\vspace{-0.2cm}
+\begin{entrylist}
+
+\entry
+{\fecha{2014 -- 2019}}
+{Bachiller en Ingeniería Informática y de Sistemas}
+{\\Facultad de Ingeniería Informática y de Sistemas. Universidad Nacional de San Antonio Abad del Cusco}
+{\small\begin{itemize}
+    \item Top 10 de la clase.
+    \item Primer lugar CusContest (categoría avanzado) — Concurso de Programación Competitiva ACM 2017.
+    \item Proyectos sobresalientes: \href{https://www.scribd.com/document/416749307/Implementacion-de-operaciones-aritmeticas-y-logicas-en-una-CPU-con-una-unidad-de-control-microprogramada}{Implementación de operaciones aritméticas y lógicas en una CPU con una unidad de control microprogramada}.
+\end{itemize}}
+
+\entry
+{\fecha{Nov 22 -- May 23}}
+{Programa de Especialización en Analítica, Data Engineer}
+{\\DMC - Data Mining Consulting}
+{}
+
+\entry
+{\fecha{Oct 23 -- Feb 24}}
+{AWS Academy Cloud Foundations}
+{\\CIBERTEC}
+{}
+
+\end{entrylist}
+
+%----------------------------------------------------------------------------------------
+% CERTIFICADOS
+%----------------------------------------------------------------------------------------
+\section{certificados}
+\vspace{0.2cm}
+\begin{entrylist}
+
+\entry{\fecha{oct - 2023}}{AWS Cloud Technical Essentials}{\\Coursera - AWS}{}
+\entry{\fecha{ago - 2023}}{Software Design and Architecture}{\\Coursera - University of Alberta}{}
+\entry{\fecha{may - 2023}}{Especialista en Data Engineer}{\\DMC Perú}{}
+\entry{\fecha{nov - 2021}}{Microsoft Certified: Azure Fundamentals}{\\Microsoft}{}
+\entry{\fecha{jun - 2021}}{Portfolio Selection and Risk Management}{\\Coursera - Universidad de Rice}{}
+\entry{\fecha{feb - 2021}}{Global Financial Markets and Instruments}{\\Coursera - Universidad de Rice}{}
+\entry{\fecha{dic - 2020}}{Super Ninja}{\\Ninja Talent}{}
+\entry{\fecha{nov - 2020}}{Financial Markets}{\\Coursera - Universidad de Yale}{}
+
+\end{entrylist}
+
+%----------------------------------------------------------------------------------------
+% INTERESES
+%----------------------------------------------------------------------------------------
+\section{intereses}
+\vspace{-0.2cm}
+{\rightskip=1.4cm
+\textbf{Mercados financieros.} Interés por la matemática financiera aplicada a los instrumentos financieros, así como la aplicación de estadística, inteligencia artificial y machine learning en dichos procesos. Actualmente llevando cursos sobre mercados financieros en plataformas digitales como Coursera.
+
+\textbf{Arquitectura Cloud.} Interés por definir, implementar y monitorear arquitecturas técnicas de soluciones en la nube nativas e híbridas, explorando las herramientas que dan plataformas como AWS, GCP o Azure.\par}
+
+\end{document}
